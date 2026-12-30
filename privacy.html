@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>知笺 · 隐私政策</title>
+  <style>
+    :root { --bg: #FAFAF8; --fg: #141413; --fg2: #4A4A46; --fg3: #8A8983; --line: rgba(20,20,19,.10); }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--fg); font-family: -apple-system, BlinkMacSystemFont, "Songti SC", "Noto Serif SC", serif; line-height: 1.75; }
+    main { max-width: 720px; margin: 0 auto; padding: 48px 24px 72px; }
+    header { border-bottom: 1px solid var(--line); padding-bottom: 20px; margin-bottom: 28px; }
+    .brand { font-size: 13px; letter-spacing: .16em; color: var(--fg3); font-family: ui-monospace, SFMono-Regular, monospace; }
+    h1 { margin: 8px 0 6px; font-size: 28px; letter-spacing: .04em; }
+    .meta { font-size: 13px; color: var(--fg3); font-family: -apple-system, sans-serif; }
+    section { margin-bottom: 24px; }
+    h2 { font-size: 17px; margin: 0 0 8px; }
+    p, li { font-size: 15px; color: var(--fg2); margin: 0 0 8px; font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif; }
+    ul { padding-left: 20px; margin: 4px 0 8px; }
+    footer { margin-top: 44px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 13px; color: var(--fg3); font-family: -apple-system, sans-serif; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+    a { color: var(--fg); text-decoration: none; border-bottom: 1px solid var(--line); }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="brand">ZHIJIAN · PRIVACY POLICY</div>
+      <h1>知笺 · 隐私政策</h1>
+      <div class="meta">更新与生效日期：2026年12月28日 · 联系邮箱：<a href="mailto:mhstory@qq.com">mhstory@qq.com</a></div>
+    </header>
+
+    <section>
+      <h2>1. 开发者与零数据收集承诺</h2>
+      <p>「知笺」（开发者联系邮箱：mhstory@qq.com）坚持纯端侧、本地优先架构。本应用不设立用户内容云端服务器，不接入任何第三方广告、统计埋点或带内容采集能力的崩溃 SDK。您的全部录音、语音实录、灵感小笺、待办清单、热词纠偏规则与个人头像均仅保存于当前设备的 iOS 受保护沙盒内，不收集、不上传、不共享、不出售任何个人数据，与 App Store 隐私标签「不收集数据」保持完全一致。</p>
+    </section>
+
+    <section>
+      <h2>2. 端侧加密与内存回放保护</h2>
+      <p>所有录制及您主动导入的音频文件均经本机硬件级加密（AES-256-GCM，密钥存留于本机 Keychain）落盘。回放原声时仅在设备内存中临时解密，绝不向磁盘二次写出明文音频，亦绝不通过网络传输。</p>
+    </section>
+
+    <section>
+      <h2>3. 系统权限调用说明（按需申请）</h2>
+      <ul>
+        <li><strong>麦克风权限</strong>：仅在您主动点击录音或「语音落字」时采集人声，可随时在系统设置关闭。</li>
+        <li><strong>语音识别权限</strong>：强制启用 iOS 端侧离线识别（requiresOnDeviceRecognition），离线飞行模式下照常可用。</li>
+        <li><strong>面容 ID / 触控 ID</strong>：仅在您主动开启「应用锁」时用于系统级本地鉴权，本应用无法读取亦不存储任何生物特征原始数据。</li>
+        <li><strong>照片选取</strong>：仅在您主动更换头像或锚定白板照片时通过系统安全照片选择器读取您选中的单张图片，不扫描整个相册。</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. Apple 登录、内购与可选网络边界</h2>
+      <p>若您使用「通过 Apple 登录」，本应用仅在本机保存 Apple 提供的最小展示信息（如昵称或隐藏邮箱）用于个人名片展示，不上传至任何服务器。应用内购买（「永久典藏版」与纯自愿打赏）完全由 Apple App Store 处理结算，本应用不采集您的支付账户信息。您可随时在「隐私印鉴」中查看出站审计计数（内容出站恒为 0），或开启「纯断网模式」阻断一切外部请求。点击「意见反馈」时仅调用系统邮件客户端或系统分享面板，是否发送完全由您决定。</p>
+    </section>
+
+    <section>
+      <h2>5. 声纹特征独立隔离与销毁</h2>
+      <p>如使用说话人归档与离线声纹功能，声纹特征向量采用独立密钥单独加密保存于本机、默认绝不同步至任何云端；您可随时在「我的 → 隐私印鉴」中一键不可逆销毁全部声纹特征与密钥。</p>
+    </section>
+
+    <section>
+      <h2>6. 您的控制权、数据导出与账号注销</h2>
+      <p>您对本机内容拥有完全控制权，可随时导出标准 Markdown、JSON 或全量归档包，或删除单条记录、清空废纸篓以物理销毁磁盘加密音频。您亦可随时在「我的 → 注销本机账号与数据」中注销登录账号或一键清空全部本机数据；如需彻底撤销 Apple 登录授权，可在 iPhone「设置 → Apple 账户 → 通过 Apple 登录」中移除知笺。</p>
+    </section>
+
+    <section>
+      <h2>7. 未成年人保护</h2>
+      <p>本应用主要面向具备完全民事行为能力的办公、学习与个人记录用户，不主动收集未满 14 周岁儿童的个人信息。</p>
+    </section>
+
+    <section>
+      <h2>8. 政策更新与联系我们</h2>
+      <p>若未来版本功能调整涉及隐私政策实质性变更，我们将在应用内显著位置提示并重新征求您的知情。如对本隐私政策有任何疑问或建议，请联系：<a href="mailto:mhstory@qq.com">mhstory@qq.com</a>。</p>
+    </section>
+
+    <footer>
+      <span>© 2026 知笺 · 言落成笺，语聚成卷</span>
+      <span><a href="./terms.html">服务条款</a> · <a href="./support.html">技术支持</a></span>
+    </footer>
+  </main>
+</body>
+</html>
